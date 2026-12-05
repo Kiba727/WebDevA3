@@ -17,32 +17,32 @@ Express - Routing
 
 ## Test Links
 
-http://localhost:8080/api/paintings
+https://webdeva3-85jh.onrender.com/api/paintings
 
-http://localhost:8080/api/painting/433
-http://localhost:8080/api/painting/43374534856
+https://webdeva3-85jh.onrender.com/api/painting/433
+https://webdeva3-85jh.onrender.com/api/painting/43374534856
 
-http://localhost:8080/api/painting/gallery/7
-http://localhost:8080/api/painting/gallery/43374534856
+https://webdeva3-85jh.onrender.com/api/painting/gallery/7
+https://webdeva3-85jh.onrender.com/api/painting/gallery/43374534856
 
-http://localhost:8080/api/painting/artist/106
-http://localhost:8080/api/painting/artist/43374534856
+https://webdeva3-85jh.onrender.com/api/painting/artist/106
+https://webdeva3-85jh.onrender.com/api/painting/artist/43374534856
 
-http://localhost:8080/api/painting/year/1850/1900
-http://localhost:8080/api/painting/year/2200/2400
+https://webdeva3-85jh.onrender.com/api/painting/year/1850/1900
+https://webdeva3-85jh.onrender.com/api/painting/year/2200/2400
 
-http://localhost:8080/api/painting/title/self
-http://localhost:8080/api/painting/title/self
+https://webdeva3-85jh.onrender.com/api/painting/title/self
+https://webdeva3-85jh.onrender.com/api/painting/title/self
 
-http://localhost:8080/api/painting/color/NAPA
-http://localhost:8080/api/painting/color/coffee%20bean
-http://localhost:8080/api/painting/color/kcvhvxchbkcj
+https://webdeva3-85jh.onrender.com/api/painting/color/NAPA
+https://webdeva3-85jh.onrender.com/api/painting/color/coffee%20bean
+https://webdeva3-85jh.onrender.com/api/painting/color/kcvhvxchbkcj
 
 
-http://localhost:8080/api/artists
-http://localhost:8080/api/artists/Netherlands
-http://localhost:8080/api/artists/sdfjjsdf
+https://webdeva3-85jh.onrender.com/api/artists
+https://webdeva3-85jh.onrender.com/api/artists/Netherlands
+https://webdeva3-85jh.onrender.com/api/artists/sdfjjsdf
 
-http://localhost:8080/api/galleries
-http://localhost:8080/api/galleries/france
-http://localhost:8080/api/galleries/kcvhvxchbkcj
+https://webdeva3-85jh.onrender.com/api/galleries
+https://webdeva3-85jh.onrender.com/api/galleries/france
+https://webdeva3-85jh.onrender.com/api/galleries/kcvhvxchbkcj
